@@ -342,6 +342,11 @@ th.filter-open .filter-popover {
     gap: 1rem;
   }
 
+  .title-block {
+    flex: unset;
+    width: 100%;
+  }
+
   .topbar-controls {
     width: 100%;
     justify-content: space-between;
