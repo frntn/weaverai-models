@@ -40,5 +40,7 @@ Once configured, each push to `main` rebuilds the site and publishes it automati
 ## UI features
 
 - Sorting by clicking each column header.
-- Prefix filters on Type, Name, Credits, and Comment (case-insensitive through WebAssembly).
+- Inline prefix filters per column, powered by WebAssembly for case-insensitive matching.
+- Light / dark theme toggle persisted locally.
+- Language toggle (FR / EN) with live translations.
 - Responsive layout showing the total number of entries and the build timestamp.
