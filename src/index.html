@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weaver.ai · Catalogue des modèles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <!-- DATA_PLACEHOLDER -->
+    <!-- BUILD_META_PLACEHOLDER -->
+    <div class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Weaver.ai</p>
+          <h1>Catalogue des modèles & coûts</h1>
+          <p class="lead">
+            Retrouvez l'ensemble des modèles Weaver.ai, leurs crédits et commentaires. Les contributions se font
+            via Pull Request en modifiant le fichier structuré <span class="code-pill">data/models.json</span>.
+          </p>
+        </div>
+        <div class="hero-meta">
+          <div>
+            <span class="meta-label">Entrées</span>
+            <span class="meta-value" id="entry-count">–</span>
+          </div>
+          <div>
+            <span class="meta-label">Généré le</span>
+            <span class="meta-value" id="generated-at">–</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="filters" aria-label="Filtres de recherche">
+        <h2>Filtrer par préfixe</h2>
+        <div class="filters-grid">
+          <label class="filter">
+            <span>Type</span>
+            <input type="text" data-filter="type" placeholder="Ex: Video" autocomplete="off" />
+          </label>
+          <label class="filter">
+            <span>Nom</span>
+            <input type="text" data-filter="name" placeholder="Ex: Flux" autocomplete="off" />
+          </label>
+          <label class="filter">
+            <span>Crédits</span>
+            <input type="text" data-filter="credits" placeholder="Ex: 10" autocomplete="off" inputmode="decimal" />
+          </label>
+          <label class="filter">
+            <span>Commentaire</span>
+            <input type="text" data-filter="comment" placeholder="Ex: 5s" autocomplete="off" />
+          </label>
+        </div>
+        <button class="reset-filters" type="button" id="reset-filters">Réinitialiser</button>
+      </section>
+
+      <section class="table-wrapper">
+        <div class="table-scroll" role="region" aria-labelledby="models-table-caption">
+          <table id="models-table">
+            <caption id="models-table-caption">Table consultable et triable des modèles Weaver.ai</caption>
+            <thead>
+              <tr>
+                <th data-sort="id" scope="col"># <span class="sort-indicator" aria-hidden="true"></span></th>
+                <th data-sort="type" scope="col">Type <span class="sort-indicator" aria-hidden="true"></span></th>
+                <th data-sort="name" scope="col">Nom <span class="sort-indicator" aria-hidden="true"></span></th>
+                <th data-sort="credits" scope="col">Crédits <span class="sort-indicator" aria-hidden="true"></span></th>
+                <th data-sort="comment" scope="col">Commentaire <span class="sort-indicator" aria-hidden="true"></span></th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="empty-state" role="status" aria-live="polite" hidden>Aucun résultat pour ces filtres.</p>
+      </section>
+
+      <section class="contribute" aria-label="Contribuer">
+        <h2>Contribuer</h2>
+        <p>
+          Pour proposer une mise à jour, éditez <span class="code-pill">data/models.json</span> puis ouvrez une Pull Request.
+          Chaque entrée doit respecter la structure <code>{"id","type","name","credits","comment"}</code>. Le script de build
+          inline les données et génère les assets prêts pour GitHub Pages.
+        </p>
+        <p>
+          Lors du build, exécutez <code>npm run build</code> pour rafraîchir les fichiers dans <span class="code-pill">docs/</span>.
+        </p>
+      </section>
+    </div>
+
+    <script type="module" src="assets/main.js"></script>
+  </body>
+</html>

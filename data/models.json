@@ -1,0 +1,954 @@
+[
+  {
+    "id": 1,
+    "type": "Image",
+    "name": "Reve",
+    "credits": "10",
+    "comment": ""
+  },
+  {
+    "id": 2,
+    "type": "Image",
+    "name": "Higgsfield Image",
+    "credits": "21",
+    "comment": ""
+  },
+  {
+    "id": 3,
+    "type": "Image",
+    "name": "GPT Image 1",
+    "credits": "8",
+    "comment": ""
+  },
+  {
+    "id": 4,
+    "type": "Image",
+    "name": "Imagen 4",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 5,
+    "type": "Image",
+    "name": "Imagen 3",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 6,
+    "type": "Image",
+    "name": "Imagen 3 Fast",
+    "credits": "3",
+    "comment": ""
+  },
+  {
+    "id": 7,
+    "type": "Image",
+    "name": "Flux 1.1 Ultra",
+    "credits": "7",
+    "comment": ""
+  },
+  {
+    "id": 8,
+    "type": "Image",
+    "name": "Flux Pro 1.1",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 9,
+    "type": "Image",
+    "name": "Flux Fast",
+    "credits": "0,4",
+    "comment": ""
+  },
+  {
+    "id": 10,
+    "type": "Image",
+    "name": "Flux Dev LoRA",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 11,
+    "type": "Image",
+    "name": "Recraft V3",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 12,
+    "type": "Image",
+    "name": "Mystic",
+    "credits": "12",
+    "comment": ""
+  },
+  {
+    "id": 13,
+    "type": "Image",
+    "name": "Ideogram V3",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 14,
+    "type": "Image",
+    "name": "Ideogram V3 Character",
+    "credits": "15",
+    "comment": ""
+  },
+  {
+    "id": 15,
+    "type": "Image",
+    "name": "Stable Diffusion 3.5",
+    "credits": "8",
+    "comment": ""
+  },
+  {
+    "id": 16,
+    "type": "Image",
+    "name": "Minimax Image 01",
+    "credits": "1",
+    "comment": ""
+  },
+  {
+    "id": 17,
+    "type": "Image",
+    "name": "Bria",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 18,
+    "type": "Image",
+    "name": "Dalle 3",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 19,
+    "type": "Image",
+    "name": "Luma Photon",
+    "credits": "2",
+    "comment": ""
+  },
+  {
+    "id": 20,
+    "type": "Image",
+    "name": "Nvidia Sana",
+    "credits": "0,2",
+    "comment": ""
+  },
+  {
+    "id": 21,
+    "type": "Image",
+    "name": "Nvidia Consistory",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 22,
+    "type": "Vector",
+    "name": "Vectorizer",
+    "credits": "24",
+    "comment": ""
+  },
+  {
+    "id": 23,
+    "type": "Vector",
+    "name": "Recraft V3 SVG",
+    "credits": "10",
+    "comment": ""
+  },
+  {
+    "id": 24,
+    "type": "Vector",
+    "name": "Text to Vector",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 25,
+    "type": "Video",
+    "name": "Wan 2.5",
+    "credits": "55",
+    "comment": ""
+  },
+  {
+    "id": 26,
+    "type": "Video",
+    "name": "Wan 2.2",
+    "credits": "66",
+    "comment": ""
+  },
+  {
+    "id": 27,
+    "type": "Video",
+    "name": "Moonvalley",
+    "credits": "165",
+    "comment": "5s"
+  },
+  {
+    "id": 28,
+    "type": "Video",
+    "name": "Moonvalley",
+    "credits": "330",
+    "comment": "10s"
+  },
+  {
+    "id": 29,
+    "type": "Video",
+    "name": "Veo 3 Text to Image",
+    "credits": "120",
+    "comment": "Fast"
+  },
+  {
+    "id": 30,
+    "type": "Video",
+    "name": "Veo 3 Text to Image",
+    "credits": "320",
+    "comment": "Standard"
+  },
+  {
+    "id": 31,
+    "type": "Video",
+    "name": "Veo 3 Image to Video",
+    "credits": "120",
+    "comment": "Fast"
+  },
+  {
+    "id": 32,
+    "type": "Video",
+    "name": "Veo 3 Image to Video",
+    "credits": "320",
+    "comment": "Standard"
+  },
+  {
+    "id": 33,
+    "type": "Video",
+    "name": "Veo 2",
+    "credits": "300",
+    "comment": "5s"
+  },
+  {
+    "id": 34,
+    "type": "Video",
+    "name": "Veo 2",
+    "credits": "400",
+    "comment": "8s"
+  },
+  {
+    "id": 35,
+    "type": "Video",
+    "name": "Seedance V1.0",
+    "credits": "18",
+    "comment": "5s - Lite"
+  },
+  {
+    "id": 36,
+    "type": "Video",
+    "name": "Seedance V1.1",
+    "credits": "36",
+    "comment": "10s - Lite"
+  },
+  {
+    "id": 37,
+    "type": "Video",
+    "name": "Seedance V1.2",
+    "credits": "88",
+    "comment": "5s - Pro"
+  },
+  {
+    "id": 38,
+    "type": "Video",
+    "name": "Seedance V1.3",
+    "credits": "176",
+    "comment": "10s - Pro"
+  },
+  {
+    "id": 39,
+    "type": "Video",
+    "name": "Pixverse V4.5",
+    "credits": "60",
+    "comment": "5s"
+  },
+  {
+    "id": 40,
+    "type": "Video",
+    "name": "Pixverse V4.6",
+    "credits": "90",
+    "comment": "10s"
+  },
+  {
+    "id": 41,
+    "type": "Video",
+    "name": "Runway Gen-4",
+    "credits": "30",
+    "comment": "5s"
+  },
+  {
+    "id": 42,
+    "type": "Video",
+    "name": "Runway Gen-5",
+    "credits": "60",
+    "comment": "10s"
+  },
+  {
+    "id": 43,
+    "type": "Video",
+    "name": "Runway Gen-3",
+    "credits": "30",
+    "comment": "5s"
+  },
+  {
+    "id": 44,
+    "type": "Video",
+    "name": "Runway Gen-4",
+    "credits": "60",
+    "comment": "10s"
+  },
+  {
+    "id": 45,
+    "type": "Video",
+    "name": "Kling 1.6",
+    "credits": "18",
+    "comment": "5s - Standard"
+  },
+  {
+    "id": 46,
+    "type": "Video",
+    "name": "Kling 1.7",
+    "credits": "36",
+    "comment": "10s - Standard"
+  },
+  {
+    "id": 47,
+    "type": "Video",
+    "name": "Kling 1.8",
+    "credits": "37,5",
+    "comment": "5s - Pro"
+  },
+  {
+    "id": 48,
+    "type": "Video",
+    "name": "Kling 1.9",
+    "credits": "75",
+    "comment": "10s - Pro"
+  },
+  {
+    "id": 49,
+    "type": "Video",
+    "name": "Kling Video",
+    "credits": "25",
+    "comment": "5s - 2.1 Standard"
+  },
+  {
+    "id": 50,
+    "type": "Video",
+    "name": "Kling Video",
+    "credits": "50",
+    "comment": "10s - 2.1 Standard"
+  },
+  {
+    "id": 51,
+    "type": "Video",
+    "name": "Kling Video",
+    "credits": "45",
+    "comment": "5s - 2.1 Pro"
+  },
+  {
+    "id": 52,
+    "type": "Video",
+    "name": "Kling Video",
+    "credits": "90",
+    "comment": "10s - 2.1 Pro"
+  },
+  {
+    "id": 53,
+    "type": "Video",
+    "name": "Kling Video",
+    "credits": "90",
+    "comment": "5s - 2.1 Master"
+  },
+  {
+    "id": 54,
+    "type": "Video",
+    "name": "Kling Video",
+    "credits": "280",
+    "comment": "10s - 2.1 Master"
+  },
+  {
+    "id": 55,
+    "type": "Video",
+    "name": "Kling Video",
+    "credits": "35",
+    "comment": "5s - 2.5 Turbo Pro"
+  },
+  {
+    "id": 56,
+    "type": "Video",
+    "name": "Kling Video",
+    "credits": "70",
+    "comment": "10s - 2.5 Turbo Pro"
+  },
+  {
+    "id": 57,
+    "type": "Video",
+    "name": "Kling 2.1 First & Last Frame",
+    "credits": "45",
+    "comment": "5s"
+  },
+  {
+    "id": 58,
+    "type": "Video",
+    "name": "Kling 2.1 First & Last Frame",
+    "credits": "90",
+    "comment": "10s"
+  },
+  {
+    "id": 59,
+    "type": "Video",
+    "name": "Luma Ray 2",
+    "credits": "108",
+    "comment": "5s"
+  },
+  {
+    "id": 60,
+    "type": "Video",
+    "name": "Luma Ray 3",
+    "credits": "194",
+    "comment": "9s"
+  },
+  {
+    "id": 61,
+    "type": "Video",
+    "name": "Luma Ray 2 Flash",
+    "credits": "36",
+    "comment": "5s"
+  },
+  {
+    "id": 62,
+    "type": "Video",
+    "name": "Luma Ray 2 Flash",
+    "credits": "65",
+    "comment": "9s"
+  },
+  {
+    "id": 63,
+    "type": "Video",
+    "name": "Minimax Video Director",
+    "credits": "60",
+    "comment": ""
+  },
+  {
+    "id": 64,
+    "type": "Video",
+    "name": "Minimax Video 01",
+    "credits": "60",
+    "comment": ""
+  },
+  {
+    "id": 65,
+    "type": "Video",
+    "name": "Hunyuan",
+    "credits": "60",
+    "comment": ""
+  },
+  {
+    "id": 66,
+    "type": "Video",
+    "name": "Skyreels",
+    "credits": "36",
+    "comment": ""
+  },
+  {
+    "id": 67,
+    "type": "Video",
+    "name": "Wan Video",
+    "credits": "24",
+    "comment": ""
+  },
+  {
+    "id": 68,
+    "type": "Video",
+    "name": "Higgsfield Video",
+    "credits": "14",
+    "comment": "Lite"
+  },
+  {
+    "id": 69,
+    "type": "Video",
+    "name": "Higgsfield Video",
+    "credits": "45",
+    "comment": "Turbo"
+  },
+  {
+    "id": 70,
+    "type": "Video",
+    "name": "Higgsfield Video",
+    "credits": "62",
+    "comment": "Preview"
+  },
+  {
+    "id": 71,
+    "type": "Enhance Image",
+    "name": "Topaz Upscale",
+    "credits": "19",
+    "comment": ""
+  },
+  {
+    "id": 72,
+    "type": "Enhance Image",
+    "name": "Topaz Sharpen",
+    "credits": "19",
+    "comment": ""
+  },
+  {
+    "id": 73,
+    "type": "Enhance Image",
+    "name": "Recraft Crisp Upscale",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 74,
+    "type": "Enhance Image",
+    "name": "Magnific Upscale",
+    "credits": "12",
+    "comment": ""
+  },
+  {
+    "id": 75,
+    "type": "Enhance Image",
+    "name": "Magnific Precision Upscale",
+    "credits": "18",
+    "comment": ""
+  },
+  {
+    "id": 76,
+    "type": "Enhance Video",
+    "name": "Bria Video Upscale",
+    "credits": "154",
+    "comment": ""
+  },
+  {
+    "id": 77,
+    "type": "Enhance Video",
+    "name": "Topaz Video Upscaler",
+    "credits": "12",
+    "comment": ""
+  },
+  {
+    "id": 78,
+    "type": "Enhance Video",
+    "name": "Real-ESRGAN Video Upscaler",
+    "credits": "2",
+    "comment": ""
+  },
+  {
+    "id": 79,
+    "type": "Enhance Video",
+    "name": "Video Smoother",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 80,
+    "type": "Generate from Image",
+    "name": "Flux Dev Redux",
+    "credits": "3",
+    "comment": ""
+  },
+  {
+    "id": 81,
+    "type": "Generate from Image",
+    "name": "Flux ControlNet & LoRA",
+    "credits": "10",
+    "comment": ""
+  },
+  {
+    "id": 82,
+    "type": "Generate from Image",
+    "name": "Flux Canny Pro",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 83,
+    "type": "Generate from Image",
+    "name": "Flux Depth Pro",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 84,
+    "type": "Generate from Image",
+    "name": "Image to Image",
+    "credits": "10",
+    "comment": ""
+  },
+  {
+    "id": 85,
+    "type": "Generate from Image",
+    "name": "Stable Diffusion controlnets",
+    "credits": "1",
+    "comment": ""
+  },
+  {
+    "id": 86,
+    "type": "Generate from Image",
+    "name": "Sketch To Image",
+    "credits": "0,1",
+    "comment": ""
+  },
+  {
+    "id": 87,
+    "type": "Generate from Video",
+    "name": "Runway Aleph",
+    "credits": "66",
+    "comment": ""
+  },
+  {
+    "id": 88,
+    "type": "Generate from Video",
+    "name": "Runway Act-Two",
+    "credits": "165",
+    "comment": ""
+  },
+  {
+    "id": 89,
+    "type": "Generate from Video",
+    "name": "Runway Act-Two",
+    "credits": "330",
+    "comment": ""
+  },
+  {
+    "id": 90,
+    "type": "Generate from Video",
+    "name": "Luma Reframe",
+    "credits": "320",
+    "comment": ""
+  },
+  {
+    "id": 91,
+    "type": "Generate from Video",
+    "name": "Luma Reframe",
+    "credits": "600",
+    "comment": ""
+  },
+  {
+    "id": 92,
+    "type": "Generate from Video",
+    "name": "Luma Modify",
+    "credits": "320",
+    "comment": ""
+  },
+  {
+    "id": 93,
+    "type": "Generate from Video",
+    "name": "Luma Modify",
+    "credits": "600",
+    "comment": ""
+  },
+  {
+    "id": 94,
+    "type": "Generate from Video",
+    "name": "Wan Vace Depth",
+    "credits": "300",
+    "comment": ""
+  },
+  {
+    "id": 95,
+    "type": "Generate from Video",
+    "name": "Wan Vace Depth",
+    "credits": "400",
+    "comment": ""
+  },
+  {
+    "id": 96,
+    "type": "Generate from Video",
+    "name": "Wan Vace Pose",
+    "credits": "18",
+    "comment": ""
+  },
+  {
+    "id": 97,
+    "type": "Generate from Video",
+    "name": "Wan Vace Pose",
+    "credits": "36",
+    "comment": ""
+  },
+  {
+    "id": 98,
+    "type": "Generate from Video",
+    "name": "Wan Vace Pose",
+    "credits": "88",
+    "comment": ""
+  },
+  {
+    "id": 99,
+    "type": "Generate from Video",
+    "name": "Wan Vace Pose",
+    "credits": "176",
+    "comment": ""
+  },
+  {
+    "id": 100,
+    "type": "Generate from Video",
+    "name": "Wan Vace Reframe",
+    "credits": "60",
+    "comment": ""
+  },
+  {
+    "id": 101,
+    "type": "Generate from Video",
+    "name": "Wan Vace Reframe",
+    "credits": "90",
+    "comment": ""
+  },
+  {
+    "id": 102,
+    "type": "Generate from Video",
+    "name": "Wan Vace Outpainting",
+    "credits": "120",
+    "comment": ""
+  },
+  {
+    "id": 103,
+    "type": "Generate from Video",
+    "name": "Hunyuan Video to Video",
+    "credits": "60",
+    "comment": ""
+  },
+  {
+    "id": 104,
+    "type": "Edit Image",
+    "name": "Reve Edit",
+    "credits": "12",
+    "comment": ""
+  },
+  {
+    "id": 105,
+    "type": "Edit Image",
+    "name": "Runway Gen- 4 Image",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 106,
+    "type": "Edit Image",
+    "name": "Seedream V4 Edit",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 107,
+    "type": "Edit Image",
+    "name": "Klux Kontext",
+    "credits": "3",
+    "comment": ""
+  },
+  {
+    "id": 108,
+    "type": "Edit Image",
+    "name": "Flux Kontext Multi Image",
+    "credits": "10",
+    "comment": ""
+  },
+  {
+    "id": 109,
+    "type": "Edit Image",
+    "name": "Flux Kontext LoRA",
+    "credits": "12",
+    "comment": ""
+  },
+  {
+    "id": 110,
+    "type": "Edit Image",
+    "name": "GPT Image 1 Edit",
+    "credits": "8",
+    "comment": ""
+  },
+  {
+    "id": 111,
+    "type": "Edit Image",
+    "name": "SeedEdit 3.0",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 112,
+    "type": "Edit Image",
+    "name": "Gemini 2.0 Flash",
+    "credits": "0,1",
+    "comment": ""
+  },
+  {
+    "id": 113,
+    "type": "Edit Image",
+    "name": "Flux Fill Pro",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 114,
+    "type": "Edit Image",
+    "name": "Flux Dev LoRA Inpaint",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 115,
+    "type": "Edit Image",
+    "name": "Ideogram V3 Inpaint",
+    "credits": "11",
+    "comment": ""
+  },
+  {
+    "id": 116,
+    "type": "Edit Image",
+    "name": "Ideogram V2 Inpaint",
+    "credits": "10",
+    "comment": ""
+  },
+  {
+    "id": 117,
+    "type": "Edit Image",
+    "name": "SD3 Inpaint",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 118,
+    "type": "Edit Image",
+    "name": "Bria Inpaint",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 119,
+    "type": "Edit Image",
+    "name": "Flux Pro Outpaint",
+    "credits": "6",
+    "comment": ""
+  },
+  {
+    "id": 120,
+    "type": "Edit Image",
+    "name": "SD3 Outpaint",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 121,
+    "type": "Edit Image",
+    "name": "SD3 Remove Background",
+    "credits": "2",
+    "comment": ""
+  },
+  {
+    "id": 122,
+    "type": "Edit Image",
+    "name": "Bria Remove Background",
+    "credits": "0,6",
+    "comment": ""
+  },
+  {
+    "id": 123,
+    "type": "Edit Image",
+    "name": "SD3 Content-Aware Fill",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 124,
+    "type": "Edit Image",
+    "name": "Kolors Virtual Try On",
+    "credits": "8",
+    "comment": ""
+  },
+  {
+    "id": 125,
+    "type": "Edit Image",
+    "name": "Replace Background",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 126,
+    "type": "Edit Image",
+    "name": "Bria Content Aware-Fill",
+    "credits": "5",
+    "comment": ""
+  },
+  {
+    "id": 127,
+    "type": "Edit Image",
+    "name": "Bria Replace Background",
+    "credits": "2",
+    "comment": ""
+  },
+  {
+    "id": 128,
+    "type": "Edit Image",
+    "name": "Relight 2.0",
+    "credits": "10",
+    "comment": ""
+  },
+  {
+    "id": 129,
+    "type": "3D Models",
+    "name": "Rodin",
+    "credits": "48",
+    "comment": ""
+  },
+  {
+    "id": 130,
+    "type": "3D Models",
+    "name": "Hunyuan 3D",
+    "credits": "18",
+    "comment": ""
+  },
+  {
+    "id": 131,
+    "type": "3D Models",
+    "name": "Trellis",
+    "credits": "2",
+    "comment": ""
+  },
+  {
+    "id": 132,
+    "type": "3D Models",
+    "name": "Meshy",
+    "credits": "4",
+    "comment": ""
+  },
+  {
+    "id": 133,
+    "type": "Avatars",
+    "name": "Omnihuman V1.5",
+    "credits": "352",
+    "comment": ""
+  },
+  {
+    "id": 134,
+    "type": "Avatars",
+    "name": "Sync 2 Pro",
+    "credits": "184",
+    "comment": ""
+  },
+  {
+    "id": 135,
+    "type": "Avatars",
+    "name": "Pixverse Lipsync",
+    "credits": "66",
+    "comment": ""
+  },
+  {
+    "id": 136,
+    "type": "Avatars",
+    "name": "Kling AI Avatar Pro",
+    "credits": "253",
+    "comment": ""
+  }
+]
