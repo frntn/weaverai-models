@@ -35,7 +35,8 @@ jobs:
         run: npm install
 
       - name: Compile table_utils to WebAssembly
-        run: cargo build --release --target wasm32-unknown-unknown -p table_utils
+        run: cargo build --release --target wasm32-unknown-unknown
+        working-directory: wasm/table_utils
 
       - name: Build static site
         run: npm run build

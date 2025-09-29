@@ -8,7 +8,7 @@ Static page for publishing the Weaver.ai model catalog on GitHub Pages.
 - `wasm/table_utils` – Rust utilities compiled to WebAssembly (prefix matching and credit parsing).
 - `src/` – HTML/CSS/JS template for the interface.
 - `scripts/build.js` – Node script that injects the data and copies assets into `docs/`.
-- `docs/` – build output used locally and by the deployment workflow.
+- `docs/` – build output produced locally or by CI; ignored from version control.
 
 ## Updating the data
 
@@ -20,7 +20,7 @@ Static page for publishing the Weaver.ai model catalog on GitHub Pages.
 
 ```bash
 # Compile the WebAssembly module (requires the wasm32-unknown-unknown target)
-cargo build --release --target wasm32-unknown-unknown -p table_utils
+cargo build --release --target wasm32-unknown-unknown --manifest-path wasm/table_utils/Cargo.toml
 
 # Generate the static output in docs/
 npm run build
@@ -32,7 +32,7 @@ The build step injects data into `docs/index.html`, copies the JS/CSS bundle and
 
 - Workflow: `.github/workflows/deploy.yml`.
 - Triggers: push on `main` or manual `workflow_dispatch`.
-- Steps: checkout → install Rust (with `wasm32-unknown-unknown`) → install Node → build WASM → `npm run build` → upload `docs/` as the Pages artifact → deploy via `actions/deploy-pages`.
+- Steps: checkout → install Rust (with `wasm32-unknown-unknown`) → install Node → build the WASM crate from `wasm/table_utils` → `npm run build` → upload `docs/` as the Pages artifact → deploy via `actions/deploy-pages`.
 - GitHub Pages must be configured to use the **GitHub Actions** source (Settings → Pages → Build and deployment).
 
 Once configured, each push to `main` rebuilds the site and publishes it automatically without committing generated files.
