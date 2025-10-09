@@ -1,4 +1,4 @@
-# Weaver.ai Models
+# Weavy.ai Models
 
 Static page for publishing the Weaver.ai model catalog on GitHub Pages.
 
