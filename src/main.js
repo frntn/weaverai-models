@@ -8,12 +8,12 @@ metaNode?.remove();
 
 const translations = {
   en: {
-    page_title: 'Unofficial weaver.ai models costs comparison',
-    title: 'Unofficial weaver.ai models costs comparison',
-    subtitle: 'Explore and compare Weaver.ai model credits. Contribute by submitting pull requests on the shared data file.',
+    page_title: 'Unofficial weavy.ai models costs comparison',
+    title: 'Unofficial weavy.ai models costs comparison',
+    subtitle: 'Explore and compare Weavy.ai model credits. Contribute by submitting pull requests on the shared data file.',
     entries_label: 'Entries',
     generated_label: 'Generated',
-    table_caption: 'Interactive table of Weaver.ai models',
+    table_caption: 'Interactive table of Weavy.ai models',
     language_switch: 'Language',
     columns: {
       id: '#',
@@ -39,13 +39,13 @@ const translations = {
     },
   },
   fr: {
-    page_title: 'Comparatif non officiel des coûts des modèles weaver.ai',
-    title: 'Comparatif non officiel des coûts des modèles weaver.ai',
+    page_title: 'Comparatif non officiel des coûts des modèles weavy.ai',
+    title: 'Comparatif non officiel des coûts des modèles weavy.ai',
     subtitle:
-      'Explorez et comparez les crédits des modèles Weaver.ai. Contribuez via Pull Request sur le fichier de données partagé.',
+      'Explorez et comparez les crédits des modèles Weavy.ai. Contribuez via Pull Request sur le fichier de données partagé.',
     entries_label: 'Entrées',
     generated_label: 'Généré le',
-    table_caption: 'Tableau interactif des modèles Weaver.ai',
+    table_caption: 'Tableau interactif des modèles Weavy.ai',
     language_switch: 'Langue',
     columns: {
       id: '#',
@@ -91,14 +91,14 @@ function translate(locale, key) {
   return value;
 }
 
-const localePreference = localStorage.getItem('weaverai.locale');
+const localePreference = localStorage.getItem('weavyai.locale');
 const browserPreferred = navigator.language?.toLowerCase().startsWith('fr') ? 'fr' : 'en';
 let currentLocale = translations[localePreference]?.page_title ? localePreference : browserPreferred;
 if (!translations[currentLocale]) {
   currentLocale = 'en';
 }
 
-const themePreference = localStorage.getItem('weaverai.theme');
+const themePreference = localStorage.getItem('weavyai.theme');
 const preferredTheme = themePreference === 'dark' ? 'dark' : 'light';
 document.documentElement.dataset.theme = preferredTheme;
 
@@ -182,7 +182,7 @@ languageButtons.forEach((button) => {
       return;
     }
     currentLocale = targetLocale;
-    localStorage.setItem('weaverai.locale', currentLocale);
+    localStorage.setItem('weavyai.locale', currentLocale);
     languageButtons.forEach((btn) => btn.classList.toggle('is-active', btn.dataset.lang === currentLocale));
     applyTranslations(currentLocale);
     collator = new Intl.Collator(currentLocale === 'fr' ? 'fr' : 'en', {
@@ -199,7 +199,7 @@ languageButtons.forEach((button) => {
 function toggleTheme() {
   const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   document.documentElement.dataset.theme = nextTheme;
-  localStorage.setItem('weaverai.theme', nextTheme);
+  localStorage.setItem('weavyai.theme', nextTheme);
   updateThemeToggleLabel();
 }
 
